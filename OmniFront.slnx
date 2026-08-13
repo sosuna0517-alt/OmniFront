@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OmniFront.vcxproj" Id="28a8c304-cecc-4972-be4a-35b15d4a4983">
+    <Deploy />
+  </Project>
+</Solution>
